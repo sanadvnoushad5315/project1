@@ -1,5 +1,4 @@
-Healthcare Patient
-
+HEALTHCARE PATIENT 
 
 A Healthcare Patient Clustering Algorithm is a machine learning project that groups patients into different categories based on their medical history, health conditions, demographics, and clinical parameters.
 
